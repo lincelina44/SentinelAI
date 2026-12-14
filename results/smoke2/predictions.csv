@@ -1,0 +1,2 @@
+id,scenario,truth,rules,rules_seconds,agent,agent_seconds,tool_count,error
+INC-001,brute_force,malicious,benign,2.400018274784088e-06,error,0.5849752000067383,0,RateLimitError

@@ -1,0 +1,7 @@
+id,scenario,truth,rules,rules_seconds,agent,agent_seconds,tool_count,error
+INC-001,brute_force,malicious,benign,2.800021320581436e-06,malicious,6.2332425999920815,2,
+INC-002,network_scan,malicious,malicious,6.700051017105579e-06,malicious,4.777097300044261,2,
+INC-003,file_change,malicious,malicious,5.299923941493034e-06,malicious,3.8580289999954402,2,
+INC-004,normal_login,benign,benign,6.900052540004253e-06,benign,4.074340800056234,2,
+INC-005,failed_login,benign,malicious,4.799920134246349e-06,benign,4.093811700004153,2,
+INC-006,admin_activity,benign,malicious,2.300017513334751e-06,benign,4.920047199935652,2,
